@@ -1,0 +1,18 @@
+# DLIO parameters for Oxford Spires (Hesai QT64 + Alphasense IMU). base_link = IMU frame;
+# baselink2lidar = T_imu_lidar from config/qt64_spires.yaml (quaternion [x y z w] converted to a matrix).
+/**:
+  ros__parameters:
+    version: 1.1.1
+    adaptive: true
+    pointcloud/deskew: true
+    pointcloud/voxelize: true
+    imu/calibration: true
+    imu/intrinsics/accel/bias: [ 0.0, 0.0, 0.0 ]
+    imu/intrinsics/accel/sm:   [ 1., 0., 0., 0., 1., 0., 0., 0., 1. ]
+    imu/intrinsics/gyro/bias: [ 0.0, 0.0, 0.0 ]
+    extrinsics/baselink2imu/t: [ 0., 0., 0. ]
+    extrinsics/baselink2imu/R: [ 1., 0., 0., 0., 1., 0., 0., 0., 1. ]
+    extrinsics/baselink2lidar/t: [ -0.0078, -0.0190, 0.0705 ]
+    extrinsics/baselink2lidar/R: [ -0.011034, -0.999937, -0.002247,
+                                   0.999935, -0.011027, -0.002841,
+                                   0.002816, -0.002278, 0.999993 ]
